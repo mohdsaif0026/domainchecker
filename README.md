@@ -20,17 +20,17 @@ CSDomain is a **real-time domain availability checker** and **brand-name generat
 
 | Hero / Landing Page | Live Scanner Feed |
 |:---:|:---:|
-| ![Hero](screenshots/hero.png) | ![Scanner](screenshots/scanner.png) |
+| ![Hero](screenshots/hero.svg) | ![Scanner](screenshots/scanner.svg) |
 
 | Results Dashboard | Domain Intelligence Stats |
 |:---:|:---:|
-| ![Results](screenshots/results.png) | ![Stats](screenshots/stats.png) |
+| ![Results](screenshots/results.svg) | ![Stats](screenshots/stats.svg) |
 
 | AI Ideas Engine | How It Works |
 |:---:|:---:|
-| ![Ideas](screenshots/ideas.png) | ![HowItWorks](screenshots/how-it-works.png) |
+| ![Ideas](screenshots/ideas.svg) | ![HowItWorks](screenshots/how-it-works.svg) |
 
-> **Note:** Screenshots are in the `screenshots/` folder. To capture them yourself, run `npm run dev`, open `http://localhost:3000`, and take screenshots of each section.
+> **Note:** Mock screenshots are provided as SVG files in the `screenshots/` folder. To replace them with real screenshots, run `npm run dev`, open `http://localhost:3000`, capture each section, and save as `.png` in the same folder (then update the image links above).
 
 ---
 
