@@ -7,6 +7,7 @@ interface ScoreRingProps {
   value: number;
   size?: number;
   label?: string;
+  ariaLabel?: string;
   className?: string;
   color?: string;
 }
@@ -26,6 +27,7 @@ export function ScoreRing({
   value,
   size = 88,
   label = "Brand Score",
+  ariaLabel,
   className,
   color = "volt",
 }: ScoreRingProps) {
@@ -43,7 +45,7 @@ export function ScoreRing({
       className={cn("relative inline-flex items-center justify-center", className)}
       style={{ width: size, height: size }}
       role="img"
-      aria-label={`${label}: ${clamped} out of 100`}
+      aria-label={ariaLabel ?? `${label}: ${clamped} out of 100`}
     >
       <svg width={size} height={size} className="-rotate-90">
         <circle
@@ -79,9 +81,11 @@ export function ScoreRing({
         >
           {clamped}
         </motion.span>
-        <span className="mt-0.5 text-[9px] font-bold uppercase tracking-widest text-white/40">
-          {label}
-        </span>
+        {label && (
+          <span className="mt-0.5 text-[9px] font-bold uppercase tracking-widest text-white/40">
+            {label}
+          </span>
+        )}
       </div>
     </div>
   );

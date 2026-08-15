@@ -96,6 +96,8 @@ export default function DomainCard({
             value={domain.score}
             size={56}
             color={scoreColor(domain.score)}
+            label=""
+            ariaLabel={`Brand Score: ${domain.score} out of 100`}
             className="flex-shrink-0"
           />
           <span className="font-mono text-[10px] font-bold uppercase tracking-widest text-white/40">
