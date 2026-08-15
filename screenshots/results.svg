@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#050505"/>
+  <rect x="10" y="10" width="240" height="140" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="118" y="60" font-family="Arial" font-size="36" font-weight="900" fill="#fff" text-anchor="middle">42</text>
+  <text x="118" y="120" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">DOMAINS ANALYZED</text>
+  <rect x="270" y="10" width="520" height="140" fill="#0a0a0b" stroke="#e8ff3a" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="530" y="60" font-family="Arial" font-size="48" font-weight="900" fill="#e8ff3a" text-anchor="middle">18</text>
+  <text x="530" y="120" font-family="monospace" font-size="9" fill="#e8ff3a" text-anchor="middle">AVAILABLE</text>
+  <rect x="10" y="170" width="240" height="120" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="130" y="220" font-family="Arial" font-size="36" font-weight="900" fill="#888" text-anchor="middle">17</text>
+  <text x="130" y="260" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">REGISTERED</text>
+  <rect x="270" y="170" width="520" height="120" fill="#0a0a0b" stroke="#ffc94d" stroke-width="2"/>
+  <text x="530" y="220" font-family="Arial" font-size="36" font-weight="900" fill="#ffc94d" text-anchor="middle">7</text>
+  <text x="530" y="260" font-family="monospace" font-size="9" fill="#ffc94d" text-anchor="middle">UNVERIFIED</text>
+  <rect x="10" y="310" width="380" height="70" fill="#0a0a0b" stroke="#e8ff3a" stroke-width="2" stroke-dasharray="4,4"/>
+  <rect x="28" y="325" width="36" height="36" fill="#e8ff3a" rx="2"/>
+  <text x="80" y="345" font-family="Arial" font-size="22" font-weight="900" fill="#e8ff3a">50</text>
+  <text x="115" y="345" font-family="monospace" font-size="9" fill="#888">ALTERNATIVE IDEAS</text>
+  <rect x="10" y="400" width="180" height="80" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="70" y="430" font-family="Arial" font-size="16" font-weight="900" fill="#fff" text-anchor="middle">saiftech</text>
+  <text x="70" y="455" font-family="Arial" font-size="12" font-weight="900" fill="#e8ff3a" text-anchor="middle">.ai</text>
+  <circle cx="155" cy="430" r="18" fill="none" stroke="#e8ff3a" stroke-width="3"/>
+  <text x="155" y="435" font-family="Arial" font-size="11" font-weight="bold" fill="#e8ff3a" text-anchor="middle">92</text>
+  <rect x="210" y="400" width="180" height="80" fill="#e8ff3a" stroke="#000" stroke-width="2"/>
+  <text x="270" y="430" font-family="Arial" font-size="16" font-weight="900" fill="#050505" text-anchor="middle">saiftech</text>
+  <text x="270" y="455" font-family="Arial" font-size="12" font-weight="900" fill="#050505" text-anchor="middle">.in</text>
+  <circle cx="355" cy="430" r="18" fill="none" stroke="#050505" stroke-width="3"/>
+  <text x="355" y="435" font-family="Arial" font-size="11" font-weight="bold" fill="#050505" text-anchor="middle">88</text>
+  <rect x="410" y="400" width="180" height="80" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="470" y="430" font-family="Arial" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">getsaiftech</text>
+  <text x="470" y="455" font-family="Arial" font-size="12" font-weight="900" fill="#e8ff3a" text-anchor="middle">.com</text>
+  <circle cx="555" cy="430" r="18" fill="none" stroke="#39ff88" stroke-width="3"/>
+  <text x="555" y="435" font-family="Arial" font-size="11" font-weight="bold" fill="#39ff88" text-anchor="middle">85</text>
+  <rect x="610" y="400" width="180" height="80" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="680" y="430" font-family="Arial" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">saiftechlabs</text>
+  <text x="680" y="455" font-family="Arial" font-size="12" font-weight="900" fill="#e8ff3a" text-anchor="middle">.io</text>
+  <circle cx="755" cy="430" r="18" fill="none" stroke="#ffc94d" stroke-width="3"/>
+  <text x="755" y="435" font-family="Arial" font-size="11" font-weight="bold" fill="#ffc94d" text-anchor="middle">79</text>
+</svg>

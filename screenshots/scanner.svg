@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#050505"/>
+  <rect x="20" y="20" width="760" height="30" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <circle cx="40" cy="35" r="6" fill="#e8ff3a"/>
+  <circle cx="58" cy="35" r="6" fill="#39ff88"/>
+  <circle cx="76" cy="35" r="6" fill="#ff4d5e"/>
+  <text x="100" y="39" font-family="monospace" font-size="11" fill="#666">csdomain-scan:~$</text>
+  <text x="30" y="80" font-family="monospace" font-size="11" fill="#444">csdomain v2.0 — sequential rdap/whois sweep · 8 domains max</text>
+  <g font-family="monospace" font-size="12">
+    <text x="30" y="120" fill="#888">$ checking saiftech.com</text>
+    <rect x="640" y="108" width="100" height="18" fill="#1a1a1e" rx="2"/>
+    <text x="690" y="121" font-size="9" font-weight="bold" fill="#666" text-anchor="middle">REGISTERED</text>
+    <text x="30" y="150" fill="#888">$ checking saiftech.ai</text>
+    <rect x="640" y="138" width="100" height="18" fill="#1a1a1e" rx="2"/>
+    <text x="690" y="151" font-size="9" font-weight="bold" fill="#e8ff3a" text-anchor="middle">AVAILABLE</text>
+    <text x="30" y="180" fill="#888">$ checking saiftech.dev</text>
+    <rect x="640" y="168" width="100" height="18" fill="#1a1a1e" rx="2"/>
+    <text x="690" y="181" font-size="9" font-weight="bold" fill="#666" text-anchor="middle">REGISTERED</text>
+    <text x="30" y="210" fill="#888">$ checking saiftech.in</text>
+    <rect x="640" y="198" width="100" height="18" fill="#1a1a1e" rx="2"/>
+    <text x="690" y="211" font-size="9" font-weight="bold" fill="#e8ff3a" text-anchor="middle">AVAILABLE</text>
+    <text x="30" y="240" fill="#888">$ checking saiftech.io</text>
+    <rect x="640" y="228" width="80" height="18" fill="#1a1a1e" rx="2"/>
+    <text x="680" y="241" font-size="9" font-weight="bold" fill="#e8ff3a" text-anchor="middle">probing...</text>
+    <text x="30" y="270" fill="#444">$ checking getsaiftech.com</text>
+    <text x="30" y="300" fill="#444">$ checking saiftechlabs.com</text>
+  </g>
+  <rect x="550" y="320" width="210" height="140" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="655" y="340" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">RDAP + WHOIS VERIFIED</text>
+  <circle cx="655" cy="400" r="30" fill="none" stroke="#e8ff3a" stroke-width="2" stroke-dasharray="5,5"/>
+  <circle cx="655" cy="400" r="15" fill="none" stroke="#1a1a1e" stroke-width="1"/>
+  <circle cx="655" cy="400" r="5" fill="#e8ff3a"/>
+</svg>

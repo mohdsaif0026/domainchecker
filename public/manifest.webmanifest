@@ -1,0 +1,16 @@
+{
+  "name": "CSDomain",
+  "short_name": "CSDomain",
+  "description": "Search, scan and verify real-time domain availability with brand scores.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

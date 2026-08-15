@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#050505"/>
+  <text x="400" y="35" font-family="Arial" font-size="22" font-weight="900" fill="#fff" text-anchor="middle">AI IDEAS</text>
+  <text x="400" y="60" font-family="Arial" font-size="14" font-weight="900" fill="#e8ff3a" text-anchor="middle">We found 50 more.</text>
+  <rect x="20" y="80" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="140" y="115" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">sparkify</text>
+  <text x="140" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">available right now, short & punchy</text>
+  <rect x="35" y="155" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="50" y="173" font-family="monospace" font-size="10" fill="#fff">sparkify.com</text>
+  <rect x="200" y="161" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="217" y="173" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="35" y="190" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="50" y="208" font-family="monospace" font-size="10" fill="#fff">sparkify.io</text>
+  <rect x="200" y="196" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="217" y="208" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="280" y="80" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="400" y="115" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">loopstack</text>
+  <text x="400" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">startup energy, easy to remember</text>
+  <rect x="295" y="155" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="310" y="173" font-family="monospace" font-size="10" fill="#fff">loopstack.io</text>
+  <rect x="460" y="161" width="35" height="16" fill="#39ff88" rx="2"/>
+  <text x="477" y="173" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">taken</text>
+  <rect x="295" y="190" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="310" y="208" font-family="monospace" font-size="10" fill="#fff">loopstack.com</text>
+  <rect x="460" y="196" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="477" y="208" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="540" y="80" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="660" y="115" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">namelab</text>
+  <text x="660" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">short & punchy, startup energy</text>
+  <rect x="555" y="155" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="570" y="173" font-family="monospace" font-size="10" fill="#fff">namelab.com</text>
+  <rect x="720" y="161" width="35" height="16" fill="#ffc94d" rx="2"/>
+  <text x="737" y="173" font-family="Arial" font-size="9" font-weight="bold" fill="#050505" text-anchor="middle">?</text>
+  <rect x="555" y="190" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="570" y="208" font-family="monospace" font-size="10" fill="#fff">namelab.io</text>
+  <rect x="720" y="196" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="737" y="208" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="20" y="280" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="140" y="315" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">voltbase</text>
+  <text x="140" y="340" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">distinctive sound, startup energy</text>
+  <rect x="35" y="355" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="50" y="373" font-family="monospace" font-size="10" fill="#fff">voltbase.com</text>
+  <rect x="200" y="361" width="35" height="16" fill="#39ff88" rx="2"/>
+  <text x="217" y="373" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">taken</text>
+  <rect x="35" y="390" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="50" y="408" font-family="monospace" font-size="10" fill="#fff">voltbase.io</text>
+  <rect x="200" y="396" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="217" y="408" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="280" y="280" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="400" y="315" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">brandly</text>
+  <text x="400" y="340" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">easy to remember, distinctive</text>
+  <rect x="295" y="355" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="310" y="373" font-family="monospace" font-size="10" fill="#fff">brandly.com</text>
+  <rect x="460" y="361" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="477" y="373" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="295" y="390" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="310" y="408" font-family="monospace" font-size="10" fill="#fff">brandly.io</text>
+  <rect x="460" y="396" width="35" height="16" fill="#39ff88" rx="2"/>
+  <text x="477" y="408" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">taken</text>
+  <rect x="540" y="280" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
+  <text x="660" y="315" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">cloudrift</text>
+  <text x="660" y="340" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">startup energy, distinctive sound</text>
+  <rect x="555" y="355" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="570" y="373" font-family="monospace" font-size="10" fill="#fff">cloudrift.com</text>
+  <rect x="720" y="361" width="35" height="16" fill="#e8ff3a" rx="2"/>
+  <text x="737" y="373" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
+  <rect x="555" y="390" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
+  <text x="570" y="408" font-family="monospace" font-size="10" fill="#fff">cloudrift.io</text>
+  <rect x="720" y="396" width="35" height="16" fill="#ffc94d" rx="2"/>
+  <text x="737" y="408" font-family="Arial" font-size="9" font-weight="bold" fill="#050505" text-anchor="middle">?</text>
+</svg>
