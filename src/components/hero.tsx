@@ -110,7 +110,7 @@ export default function Hero({ onSearch, loading = false }: HeroProps) {
           className="relative mt-6 font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tightest sm:mt-8 sm:text-7xl lg:text-[7.5rem]"
         >
           <span className="block text-white">The Domain</span>
-          <span className="block whitespace-nowrap">
+          <span className="block whitespace-normal sm:whitespace-nowrap">
             <span className="shimmer-text">You Didn't Know</span>
           </span>
           <span className="relative mt-2 inline-block bg-volt px-4 py-1 text-ink-950 shadow-brutal">

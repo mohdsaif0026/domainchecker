@@ -36,7 +36,7 @@ function Stat({
 function AlternativesChip({ count, inView }: { count: number; inView: boolean }) {
   const n = useCountUp(count, 900, inView);
   return (
-    <div className="flex items-center gap-3 border-2 border-dashed border-volt/30 px-4 py-3 sm:gap-4 sm:px-5 sm:py-4 lg:col-span-12">
+    <div className="flex items-center gap-3 border-2 border-dashed border-volt/30 px-4 py-3 sm:col-span-2 sm:gap-4 sm:px-5 sm:py-4 lg:col-span-12">
       <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center border-2 border-black bg-volt text-ink-950 shadow-brutal-soft sm:h-11 sm:w-11">
         <Lightbulb className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
       </span>

@@ -46,7 +46,7 @@ export function HowItWorks() {
   return (
     <section
       id="how-it-works"
-      className="relative overflow-hidden bg-ink-950 py-16 sm:py-24 sm:py-32"
+      className="relative overflow-hidden bg-ink-950 py-24 sm:py-32"
     >
       <div
         aria-hidden
@@ -59,7 +59,7 @@ export function HowItWorks() {
         01
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
+      <div className="relative mx-auto max-w-7xl px-6">
         <div className="relative">
           <div className="flex items-center gap-3">
             <span
@@ -86,21 +86,21 @@ export function HowItWorks() {
           />
         </div>
 
-        <div className="mt-12 grid gap-4 sm:mt-16 sm:gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-16 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {STEPS.map((step, i) => {
             const Icon = step.icon;
             return (
               <div
                 key={step.num}
                 className={cn(
-                  "card-brutal clip-notch group relative p-5 pt-12 sm:p-6 sm:pt-14",
+                  "card-brutal clip-notch group relative p-6 pt-14",
                   i % 2 === 1 && "md:translate-y-8",
                   i === 3 && "xl:translate-y-0"
                 )}
               >
                 <span
                   aria-hidden
-                  className="absolute top-4 right-4 font-display text-outline-faint text-5xl leading-none select-none sm:text-6xl"
+                  className="absolute top-4 right-4 font-display text-outline-faint text-6xl leading-none select-none"
                 >
                   {step.num}
                 </span>
@@ -116,7 +116,7 @@ export function HowItWorks() {
                 {i > 0 && (
                   <span
                     aria-hidden
-                    className="absolute top-1/2 -left-4 hidden h-10 w-10 -translate-y-1/2 items-center justify-center border-2 border-white/20 bg-ink-900 text-volt xl:flex"
+                    className="absolute top-1/2 -left-6 hidden h-10 w-10 -translate-y-1/2 items-center justify-center border-2 border-white/20 bg-ink-900 text-volt xl:flex"
                   >
                     <ArrowRight size={16} />
                   </span>
@@ -124,16 +124,16 @@ export function HowItWorks() {
 
                 <span
                   className={cn(
-                    "flex h-10 w-10 items-center justify-center border-2 border-ink-950 shadow-brutal-soft sm:h-12 sm:w-12",
+                    "flex h-12 w-12 items-center justify-center border-2 border-ink-950 shadow-brutal-soft",
                     step.square
                   )}
                 >
-                  <Icon size={20} strokeWidth={2} className="sm:h-6 sm:w-6" />
+                  <Icon size={22} strokeWidth={2} />
                 </span>
 
                 <h3
                   className={cn(
-                    "mt-5 font-display text-lg font-bold uppercase tracking-wide sm:mt-6 sm:text-xl",
+                    "mt-6 font-display text-xl font-bold uppercase tracking-wide",
                     step.accent
                   )}
                 >
@@ -154,7 +154,7 @@ export function HowItWorks() {
           })}
         </div>
 
-        <div className="mt-16 flex flex-wrap items-center gap-4 sm:mt-20 sm:gap-6">
+        <div className="mt-20 flex flex-wrap items-center gap-6 sm:mt-24">
           <a href="#top" className="btn-brutal">
             Start searching
             <ArrowRight size={16} />
