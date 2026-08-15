@@ -142,7 +142,7 @@ export default function ResultsDashboard({
 
   return (
     <section className="relative">
-      <div className="glass-strong sticky top-14 z-30 border-b-2 border-white/10 sm:top-16">
+      <div className="glass-strong relative border-b-2 border-white/10 lg:sticky lg:top-16 lg:z-30">
         <div className="mx-auto max-w-7xl px-4 py-3 sm:px-6 sm:py-4 lg:px-8">
           <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
             <div className="flex-1">
