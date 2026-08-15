@@ -52,7 +52,7 @@ function DomainName({ d, invert }: { d: ScoredDomain; invert?: boolean }) {
   return (
     <span
       className={cn(
-        "break-all font-display text-xl font-extrabold uppercase leading-[0.95] tracking-tight sm:text-2xl",
+        "break-all font-display text-lg font-extrabold uppercase leading-[0.95] tracking-tight sm:text-xl lg:text-2xl",
         invert ? "text-ink-950" : "text-white"
       )}
     >
@@ -81,7 +81,7 @@ function StatTile({
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.5, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
       className={cn(
-        "card-brutal clip-notch relative flex flex-col gap-5 overflow-hidden p-5",
+        "card-brutal clip-notch relative flex flex-col gap-4 overflow-hidden p-4 sm:gap-5 sm:p-5",
         cfg.border,
         voltBg && "border-volt bg-volt text-ink-950",
         stripes && "diagonal-stripes-dark",
@@ -121,9 +121,17 @@ function StatTile({
           <div className="mt-auto flex items-end justify-between gap-3">
             <ScoreRing
               value={d.score}
+              size={56}
+              label="Score"
+              color={cfg.scoreColor ?? (voltBg ? "acid" : "volt")}
+              className="sm:hidden"
+            />
+            <ScoreRing
+              value={d.score}
               size={64}
               label="Score"
               color={cfg.scoreColor ?? (voltBg ? "acid" : "volt")}
+              className="hidden sm:block"
             />
             <div className="flex flex-col items-end gap-1">
               <span
@@ -147,12 +155,12 @@ function StatTile({
         </>
       ) : (
         <>
-          <span className="font-display text-5xl font-extrabold leading-none text-white/15">
+          <span className="font-display text-4xl font-extrabold leading-none text-white/15 sm:text-5xl">
             —
           </span>
           <div className="mt-auto flex items-end justify-between gap-3">
             <div
-              className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-dashed border-white/10 font-mono text-sm text-white/25"
+              className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-dashed border-white/10 font-mono text-sm text-white/25 sm:h-16 sm:w-16"
               aria-hidden="true"
             >
               —
@@ -171,7 +179,7 @@ export default function Stats({ stats }: { stats: SearchResponse["stats"] | null
   const anyPresent = stats != null && Object.values(stats).some(Boolean);
 
   return (
-    <section id="domain-intelligence" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+    <section id="domain-intelligence" className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20 lg:px-8">
       <SectionHeading
         kicker="INTELLIGENCE"
         title={
@@ -180,13 +188,13 @@ export default function Stats({ stats }: { stats: SearchResponse["stats"] | null
           </>
         }
       />
-      <p className="mt-6 max-w-2xl text-base text-white/60">
+      <p className="mt-4 max-w-2xl text-sm text-white/60 sm:mt-6 sm:text-base">
         {anyPresent
           ? "Ranked insights pulled from every available domain in your results."
           : "Search a name to light up these stats."}
       </p>
 
-      <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
+      <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-5 md:grid-cols-2 xl:grid-cols-4">
         {TILES.map((cfg, i) => (
           <StatTile key={cfg.key} cfg={cfg} d={stats?.[cfg.key]} index={i} />
         ))}

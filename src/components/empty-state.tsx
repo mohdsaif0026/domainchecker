@@ -8,7 +8,7 @@ const TLDS = [".com", ".in", ".ai", ".dev", ".io", ".tech", ".xyz", ".co", ".app
 
 export default function EmptyState({ onSearch }: { onSearch: (q: string) => void }) {
   return (
-    <section className="relative overflow-hidden px-4 py-16 sm:py-24">
+    <section className="relative overflow-hidden px-4 py-12 sm:py-24">
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
@@ -25,22 +25,22 @@ export default function EmptyState({ onSearch }: { onSearch: (q: string) => void
           </span>
         </motion.div>
 
-        <h2 className="mt-6 font-display text-6xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-8xl">
+        <h2 className="mt-5 font-display text-4xl font-extrabold uppercase leading-[0.9] tracking-tight sm:mt-6 sm:text-8xl">
           <span className="text-outline-volt">No Domains</span>{" "}
           <span className="text-volt">Yet</span>
         </h2>
 
-        <p className="mx-auto mt-5 max-w-md font-body text-sm text-white/60 sm:text-base">
+        <p className="mx-auto mt-4 max-w-md font-body text-sm text-white/60 sm:mt-5 sm:text-base">
           Enter a name above and we'll scan 100+ domain combinations in real time.
         </p>
 
         <Ghost
-          className="mx-auto mt-10 h-20 w-20 animate-float text-volt"
+          className="mx-auto mt-8 h-16 w-16 animate-float text-volt sm:mt-10 sm:h-20 sm:w-20"
           aria-hidden="true"
         />
-        <ArrowDown className="mx-auto mt-3 h-6 w-6 animate-bounce text-volt/70" aria-hidden="true" />
+        <ArrowDown className="mx-auto mt-3 h-5 w-5 animate-bounce text-volt/70 sm:h-6 sm:w-6" aria-hidden="true" />
 
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-2 sm:mt-6">
           {EXAMPLES.map((ex, i) => (
             <motion.button
               key={ex}
@@ -57,7 +57,7 @@ export default function EmptyState({ onSearch }: { onSearch: (q: string) => void
           ))}
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-1.5">
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-1.5 sm:mt-6">
           {TLDS.map((t) => (
             <span
               key={t}

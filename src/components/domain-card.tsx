@@ -34,21 +34,21 @@ const SOURCE_LABEL: Record<ScoredDomain["source"], string> = {
 function StatusBadge({ status }: { status: ScoredDomain["status"] }) {
   if (status === "available") {
     return (
-      <span className="sticker absolute right-4 top-4 bg-volt text-ink-950 shadow-brutal-soft">
+      <span className="sticker absolute right-3 top-3 bg-volt text-ink-950 shadow-brutal-soft sm:right-4 sm:top-4">
         Available
       </span>
     );
   }
   if (status === "registered") {
     return (
-      <span className="sticker absolute right-4 top-4 border-white/25 bg-white/10 text-white/70">
+      <span className="sticker absolute right-3 top-3 border-white/25 bg-white/10 text-white/70 sm:right-4 sm:top-4">
         Registered
       </span>
     );
   }
   return (
-    <span className="sticker absolute right-4 top-4 bg-gold text-ink-950 shadow-brutal-soft">
-      Unknown — can't verify
+    <span className="sticker absolute right-3 top-3 bg-gold text-ink-950 shadow-brutal-soft sm:right-4 sm:top-4">
+      Unknown
     </span>
   );
 }
@@ -72,25 +72,31 @@ export default function DomainCard({
       initial={{ opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: Math.min(index * 0.04, 0.6), ease: [0.22, 1, 0.36, 1] }}
-      className="card-brutal p-6 sm:p-8"
+      className="card-brutal p-4 sm:p-8"
     >
       <StatusBadge status={domain.status} />
 
       <div className={cn(registered && "opacity-60 saturate-50")}>
-        <header className="flex items-start justify-between gap-4 pr-20">
-          <h3 className="break-all font-display text-2xl font-extrabold uppercase leading-none tracking-tight text-white sm:text-4xl">
+        <header className="flex items-start justify-between gap-3 pr-16 sm:gap-4 sm:pr-20">
+          <h3 className="break-all font-display text-xl font-extrabold uppercase leading-none tracking-tight text-white sm:text-4xl">
             {domain.label}
             <span className="text-volt">.{domain.extension}</span>
           </h3>
           <ScoreRing
             value={domain.score}
+            size={64}
+            color={scoreColor(domain.score)}
+            className="flex-shrink-0 sm:hidden"
+          />
+          <ScoreRing
+            value={domain.score}
             size={88}
             color={scoreColor(domain.score)}
-            className="flex-shrink-0"
+            className="hidden flex-shrink-0 sm:block"
           />
         </header>
 
-        <div className="mt-5 flex flex-wrap gap-1.5">
+        <div className="mt-4 flex flex-wrap gap-1.5 sm:mt-5">
           {domain.tags.map((t) => (
             <Tag key={t} tone="glass">
               {t}
@@ -106,7 +112,7 @@ export default function DomainCard({
           </ul>
         )}
 
-        <div className="mt-5 space-y-1.5 font-mono text-xs text-white/70">
+        <div className="mt-4 space-y-1.5 font-mono text-xs text-white/70 sm:mt-5">
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <ShieldCheck className="h-3.5 w-3.5 text-acid" aria-hidden="true" />
             Verified {formatRelativeTime(domain.verifiedAt)}
@@ -174,14 +180,14 @@ export default function DomainCard({
         </div>
       </div>
 
-      <div className="mt-6 flex flex-wrap items-center gap-2 border-t-2 border-white/10 pt-5">
+      <div className="mt-5 flex flex-wrap items-center gap-2 border-t-2 border-white/10 pt-4 sm:mt-6 sm:pt-5">
         <a
           href={checkUrl}
           target="_blank"
           rel="noopener noreferrer"
           className={cn(
             registered ? "btn-outline-brutal" : "btn-brutal",
-            "flex-1 px-4 py-3 text-xs sm:flex-none"
+            "flex-1 px-3 py-2.5 text-xs sm:flex-none sm:px-4 sm:py-3"
           )}
         >
           {registered ? "Transfer / Backorder" : "Register"} →
@@ -191,7 +197,7 @@ export default function DomainCard({
           type="button"
           onClick={() => void copy(domain.domain)}
           aria-label={`Copy ${domain.domain}`}
-          className="inline-flex h-11 items-center gap-1.5 border-2 border-white/20 px-3 font-display text-xs font-bold uppercase tracking-wider text-white transition-colors hover:border-volt hover:text-volt"
+          className="inline-flex h-10 items-center gap-1.5 border-2 border-white/20 px-3 font-display text-xs font-bold uppercase tracking-wider text-white transition-colors hover:border-volt hover:text-volt sm:h-11"
         >
           {copied ? (
             <Check className="h-4 w-4 text-acid" aria-hidden="true" />
@@ -205,7 +211,7 @@ export default function DomainCard({
           onClick={() => toggle(domain.domain)}
           aria-label={favorite ? `Unsave ${domain.domain}` : `Save ${domain.domain}`}
           aria-pressed={favorite}
-          className="inline-flex h-11 w-11 items-center justify-center border-2 border-white/20 text-white/70 transition-colors hover:border-neon-pink hover:text-neon-pink"
+          className="inline-flex h-10 w-10 items-center justify-center border-2 border-white/20 text-white/70 transition-colors hover:border-neon-pink hover:text-neon-pink sm:h-11 sm:w-11"
         >
           <Heart className={cn("h-5 w-5", favorite && "fill-volt text-volt")} aria-hidden="true" />
         </button>

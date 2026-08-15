@@ -22,11 +22,11 @@ function Stat({
 }) {
   const count = useCountUp(value, 900, inView);
   return (
-    <div className={cn("border-2 border-white/10 border-b-8 px-5 py-6 sm:px-8 sm:py-8", className)}>
-      <p className={cn("font-display text-5xl font-extrabold uppercase leading-none tracking-tight sm:text-7xl", numberClass)}>
+    <div className={cn("border-2 border-white/10 border-b-8 px-4 py-4 sm:px-8 sm:py-8", className)}>
+      <p className={cn("font-display text-3xl font-extrabold uppercase leading-none tracking-tight sm:text-5xl lg:text-7xl", numberClass)}>
         {count}
       </p>
-      <p className={cn("mt-3 font-mono text-[11px] font-bold uppercase tracking-widest", labelClass ?? "text-white/50")}>
+      <p className={cn("mt-2 font-mono text-[10px] font-bold uppercase tracking-widest sm:mt-3 sm:text-[11px]", labelClass ?? "text-white/50")}>
         {label}
       </p>
     </div>
@@ -36,12 +36,12 @@ function Stat({
 function AlternativesChip({ count, inView }: { count: number; inView: boolean }) {
   const n = useCountUp(count, 900, inView);
   return (
-    <div className="flex items-center gap-4 border-2 border-dashed border-volt/30 px-5 py-4 lg:col-span-12">
-      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center border-2 border-black bg-volt text-ink-950 shadow-brutal-soft">
-        <Lightbulb className="h-5 w-5" aria-hidden="true" />
+    <div className="flex items-center gap-3 border-2 border-dashed border-volt/30 px-4 py-3 sm:gap-4 sm:px-5 sm:py-4 lg:col-span-12">
+      <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center border-2 border-black bg-volt text-ink-950 shadow-brutal-soft sm:h-11 sm:w-11">
+        <Lightbulb className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
       </span>
-      <p className="font-display text-4xl font-extrabold text-volt sm:text-5xl">{n}</p>
-      <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-white/60">
+      <p className="font-display text-2xl font-extrabold text-volt sm:text-4xl lg:text-5xl">{n}</p>
+      <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-white/60 sm:text-[11px]">
         Alternative ideas
       </p>
     </div>
@@ -55,7 +55,7 @@ export default function StatsSummary({ data }: { data: SearchResponse }) {
     <section
       ref={ref}
       aria-label="Scan summary"
-      className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-12"
+      className="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3 lg:grid-cols-12"
     >
       <Stat
         value={data.generated.length}
@@ -67,7 +67,7 @@ export default function StatsSummary({ data }: { data: SearchResponse }) {
         value={data.available}
         label="Available"
         inView={inView}
-        numberClass="text-volt sm:text-8xl"
+        numberClass="text-volt lg:text-8xl"
         labelClass="text-volt"
         className="bg-diagonal-stripes-dark border-volt/40 lg:col-span-8"
       />

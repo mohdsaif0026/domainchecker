@@ -153,19 +153,19 @@ export default function Scanner({ query }: { query: string | null }) {
   }, [query]);
 
   return (
-    <section id="live-scanner" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+    <section id="live-scanner" className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20 lg:px-8">
       <SectionHeading kicker="LIVE FEED" title="Domain Scanner" />
 
-      <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-start">
+      <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-start sm:mt-10 sm:gap-8">
         <div className="clip-notch border-2 border-white/10 bg-ink-900 shadow-brutal">
-          <div className="flex items-center gap-2 border-b-2 border-white/10 px-4 py-3">
-            <span className="h-3 w-3 rounded-full bg-volt" aria-hidden="true" />
-            <span className="h-3 w-3 rounded-full bg-acid" aria-hidden="true" />
-            <span className="h-3 w-3 rounded-full bg-neon-red" aria-hidden="true" />
-            <span className="ml-3 font-mono text-xs text-white/50">
+          <div className="flex items-center gap-2 border-b-2 border-white/10 px-3 py-2.5 sm:px-4 sm:py-3">
+            <span className="h-2.5 w-2.5 rounded-full bg-volt sm:h-3 sm:w-3" aria-hidden="true" />
+            <span className="h-2.5 w-2.5 rounded-full bg-acid sm:h-3 sm:w-3" aria-hidden="true" />
+            <span className="h-2.5 w-2.5 rounded-full bg-neon-red sm:h-3 sm:w-3" aria-hidden="true" />
+            <span className="ml-2 font-mono text-[10px] text-white/50 sm:ml-3 sm:text-xs">
               csdomain-scan:~$
               <span
-                className="ml-1 inline-block h-3.5 w-2 translate-y-0.5 bg-volt animate-blink"
+                className="ml-1 inline-block h-3 w-1.5 translate-y-0.5 bg-volt animate-blink sm:h-3.5 sm:w-2"
                 aria-hidden="true"
               />
             </span>
@@ -174,14 +174,14 @@ export default function Scanner({ query }: { query: string | null }) {
             role="log"
             aria-live="polite"
             aria-label="Live domain scan results"
-            className="min-h-[340px] px-4 py-4 sm:px-6"
+            className="min-h-[240px] px-3 py-3 sm:min-h-[340px] sm:px-6 sm:py-4"
           >
-            <p className="font-mono text-xs text-white/25">
+            <p className="font-mono text-[10px] text-white/25 sm:text-xs">
               csdomain v2.0 — sequential rdap/whois sweep · 8 domains max
             </p>
-            <div className="mt-4 space-y-1.5">
+            <div className="mt-3 space-y-1.5 sm:mt-4">
               {rows.length === 0 && (
-                <p className="font-mono text-xs text-white/25">
+                <p className="font-mono text-[10px] text-white/25 sm:text-xs">
                   awaiting payload
                   <span className="animate-blink text-volt">▌</span>
                 </p>
@@ -192,11 +192,11 @@ export default function Scanner({ query }: { query: string | null }) {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.25 }}
-                  className="flex items-center justify-between gap-3 py-0.5"
+                  className="flex items-center justify-between gap-2 py-0.5 sm:gap-3"
                 >
-                  <span className="flex min-w-0 items-baseline gap-1.5 font-mono text-xs sm:text-sm">
+                  <span className="flex min-w-0 items-baseline gap-1.5 font-mono text-[11px] sm:text-sm">
                     <span className="text-white/30">$</span>
-                    <span className="text-white/30">checking</span>
+                    <span className="hidden text-white/30 sm:inline">checking</span>
                     <span className="truncate text-white/90">{row.domain}</span>
                   </span>
                   {row.status === "checking" ? (

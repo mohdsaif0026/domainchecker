@@ -19,6 +19,8 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -26,6 +28,10 @@ body {
   color: #f4f4f5;
   font-family: var(--font-body);
   overflow-x: hidden;
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeSpeed;
 }
 
 /* Grain / noise overlay */
@@ -37,6 +43,36 @@ body {
   opacity: 0.05;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   mix-blend-mode: overlay;
+}
+
+/* Disable expensive effects on mobile for performance */
+@media (max-width: 767px) {
+  .noise-overlay {
+    opacity: 0.03;
+  }
+  .glass,
+  .glass-strong {
+    backdrop-filter: blur(8px);
+  }
+  .card-brutal {
+    box-shadow: 6px 6px 0 0 rgba(0, 0, 0, 0.9);
+  }
+  .card-brutal:hover {
+    box-shadow: 8px 8px 0 0 rgba(0, 0, 0, 0.9);
+  }
+  .marquee-track {
+    animation: marquee 40s linear infinite;
+  }
+  .marquee-track-reverse {
+    animation: marquee-reverse 48s linear infinite;
+  }
+}
+
+/* GPU acceleration for animated elements */
+.marquee-track,
+.marquee-track-reverse {
+  will-change: transform;
+  backface-visibility: hidden;
 }
 
 .text-outline {

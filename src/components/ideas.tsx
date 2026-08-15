@@ -99,8 +99,8 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
     : TEASERS;
 
   return (
-    <section id="ai-ideas" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-      <div className="flex flex-wrap items-end justify-between gap-6">
+    <section id="ai-ideas" className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20 lg:px-8">
+      <div className="flex flex-wrap items-end justify-between gap-4 sm:gap-6">
         <div>
           <SectionHeading
             kicker="AI IDEAS"
@@ -112,7 +112,7 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
               </>
             }
           />
-          <p className="mt-6 max-w-2xl text-base text-white/60">
+          <p className="mt-4 max-w-2xl text-sm text-white/60 sm:mt-6 sm:text-base">
             A neural idea engine spawns fresh brand names from your search and pre-scans two
             extensions each for availability.
           </p>
@@ -131,10 +131,10 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
         )}
       </div>
 
-      <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+      <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-5 md:grid-cols-2 xl:grid-cols-3">
         {loading &&
           Array.from({ length: 6 }).map((_, i) => (
-            <div key={`s-${i}`} className="card-brutal clip-cut p-6">
+            <div key={`s-${i}`} className="card-brutal clip-cut p-5 sm:p-6">
               <div className="skeleton h-8 w-32" />
               <div className="skeleton mt-5 h-4 w-full" />
               <div className="skeleton mt-2 h-4 w-2/3" />
@@ -143,7 +143,7 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
           ))}
 
         {!loading && error && (
-          <div className="col-span-full flex flex-col items-center gap-4 py-16">
+          <div className="col-span-full flex flex-col items-center gap-4 py-12 sm:py-16">
             <p className="font-mono text-sm font-bold uppercase tracking-wider text-neon-red">
               ideas feed dropped the signal.
             </p>
@@ -168,10 +168,10 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: i * 0.06, ease: [0.22, 1, 0.36, 1] }}
-              className="card-brutal clip-cut flex flex-col gap-4 p-6"
+              className="card-brutal clip-cut flex flex-col gap-4 p-5 sm:p-6"
             >
               <div className="flex items-start justify-between gap-3">
-                <h3 className="font-display text-2xl font-extrabold uppercase leading-none tracking-tight text-white sm:text-3xl">
+                <h3 className="font-display text-xl font-extrabold uppercase leading-none tracking-tight text-white sm:text-2xl lg:text-3xl">
                   {idea.name}
                 </h3>
                 <button
@@ -201,7 +201,7 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: i * 0.05, ease: [0.22, 1, 0.36, 1] }}
-                className="card-brutal clip-cut flex flex-col gap-4 p-6"
+                className="card-brutal clip-cut flex flex-col gap-4 p-5 sm:p-6"
               >
                 <div className="flex items-start justify-between gap-3">
                   <Sparkles className="h-5 w-5 text-volt" aria-hidden="true" />
@@ -209,7 +209,7 @@ export default function Ideas({ query, alternatives, onSearch }: IdeasProps) {
                     press search to light up
                   </span>
                 </div>
-                <h3 className="mt-6 font-display text-3xl font-extrabold uppercase leading-none tracking-tight text-white/85">
+                <h3 className="mt-4 font-display text-2xl font-extrabold uppercase leading-none tracking-tight text-white/85 sm:mt-6 sm:text-3xl">
                   {name}
                 </h3>
               </motion.article>

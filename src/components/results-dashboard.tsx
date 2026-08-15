@@ -51,12 +51,12 @@ function RailLabel({ children }: { children: ReactNode }) {
 function SkeletonGrid() {
   return (
     <div
-      className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3"
+      className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 xl:grid-cols-3"
       aria-busy="true"
       aria-label="Scanning domains"
     >
       {Array.from({ length: 6 }).map((_, i) => (
-        <div key={i} className="skeleton h-64" />
+        <div key={i} className="skeleton h-56 sm:h-64" />
       ))}
     </div>
   );
@@ -64,7 +64,7 @@ function SkeletonGrid() {
 
 function ErrorPanel({ message, onRetry }: { message: string; onRetry: () => void }) {
   return (
-    <div role="alert" className="card-brutal flex flex-col items-center gap-4 p-10 text-center">
+    <div role="alert" className="card-brutal flex flex-col items-center gap-4 p-8 text-center sm:p-10">
       <AlertTriangle className="h-10 w-10 text-neon-red" aria-hidden="true" />
       <h3 className="font-display text-2xl font-bold uppercase text-neon-red">Scan failed</h3>
       <p className="max-w-md font-mono text-sm text-white/60">{message}</p>
@@ -142,8 +142,8 @@ export default function ResultsDashboard({
 
   return (
     <section className="relative">
-      <div className="glass-strong sticky top-[64px] z-30 border-b-2 border-white/10">
-        <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
+      <div className="glass-strong sticky top-[56px] z-30 border-b-2 border-white/10 sm:top-[64px]">
+        <div className="mx-auto max-w-7xl px-4 py-3 sm:px-6 sm:py-4 lg:px-8">
           <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
             <div className="flex-1">
               <SearchBar size="sticky" onSubmit={onSearch} defaultValue={data.query} />
@@ -155,10 +155,10 @@ export default function ResultsDashboard({
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8 lg:px-8">
         <StatsSummary data={data} />
 
-        <div className="mt-8 space-y-4 pb-24">
+        <div className="mt-6 space-y-4 pb-16 sm:mt-8 sm:pb-24">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="font-mono text-xs uppercase tracking-wider text-white/50">
               Showing{" "}
@@ -221,7 +221,7 @@ export default function ResultsDashboard({
           </div>
 
           {ranked.length === 0 ? (
-            <div className="card-brutal flex flex-col items-center gap-4 p-10 text-center">
+            <div className="card-brutal flex flex-col items-center gap-4 p-8 text-center sm:p-10">
               <FilterX className="h-8 w-8 text-white/40" aria-hidden="true" />
               <p className="font-display text-xl font-bold uppercase tracking-tight text-white">
                 No domains match those filters
@@ -235,7 +235,7 @@ export default function ResultsDashboard({
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 xl:grid-cols-3">
               {ranked.map((d, i) => (
                 <DomainCard key={d.domain} domain={d} index={i} />
               ))}

@@ -84,7 +84,7 @@ export default function Hero({ onSearch, loading = false }: HeroProps) {
         variants={container}
         initial="hidden"
         animate="show"
-        className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col items-center justify-center px-4 py-16 text-center sm:px-6 lg:px-8"
+        className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col items-center justify-center px-4 py-12 text-center sm:px-6 sm:py-16 lg:px-8"
       >
         <motion.div
           variants={item}
@@ -107,32 +107,32 @@ export default function Hero({ onSearch, loading = false }: HeroProps) {
 
         <motion.h1
           variants={item}
-          className="relative mt-8 font-display text-5xl font-extrabold uppercase leading-[0.95] tracking-tightest sm:text-7xl lg:text-[7.5rem]"
+          className="relative mt-6 font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tightest sm:mt-8 sm:text-7xl lg:text-[7.5rem]"
         >
           <span className="block text-white">The Domain</span>
           <span className="block whitespace-nowrap">
-            <span className="shimmer-text">You Didn&apos;t Know</span>
+            <span className="shimmer-text">You Didn't Know</span>
           </span>
           <span className="relative mt-2 inline-block bg-volt px-4 py-1 text-ink-950 shadow-brutal">
             Was Available<span className="text-ink-950">.</span>
           </span>
-          <span className="sticker absolute -right-2 top-[-1.5rem] rotate-6 bg-neon-pink text-ink-950 shadow-brutal-soft sm:right-[-3rem] sm:top-[-2rem]">
+          <span className="sticker absolute -right-1 top-[-1.2rem] rotate-6 bg-neon-pink text-ink-950 shadow-brutal-soft sm:right-[-3rem] sm:top-[-2rem]">
             Hot right now
           </span>
         </motion.h1>
 
         <motion.p
           variants={item}
-          className="mt-8 max-w-xl text-base text-white/70 sm:text-lg"
+          className="mt-6 max-w-xl text-sm text-white/70 sm:mt-8 sm:text-lg"
         >
           Enter a name. Discover available domains. Build a brand.
         </motion.p>
 
-        <motion.div variants={item} className="mt-8 w-full max-w-3xl">
+        <motion.div variants={item} className="mt-6 w-full max-w-3xl sm:mt-8">
           <SearchBar onSubmit={onSearch} size="hero" loading={loading} />
         </motion.div>
 
-        <motion.div variants={item} className="mt-6 flex flex-wrap items-center justify-center gap-2">
+        <motion.div variants={item} className="mt-5 flex flex-wrap items-center justify-center gap-2 sm:mt-6">
           <span className="font-mono text-xs font-bold uppercase tracking-widest text-white/40">
             Try:
           </span>
@@ -166,14 +166,14 @@ export default function Hero({ onSearch, loading = false }: HeroProps) {
 
         <motion.div
           variants={item}
-          className="mt-12 grid w-full max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4"
+          className="mt-10 grid w-full max-w-2xl grid-cols-2 gap-2 sm:mt-12 sm:gap-3 sm:grid-cols-4"
         >
           {STATS.map((s) => (
-            <div key={s.label} className="glass clip-cut px-4 py-3 text-left">
-              <p className="font-display text-2xl font-extrabold uppercase text-volt">
+            <div key={s.label} className="glass clip-cut px-3 py-2.5 text-left sm:px-4 sm:py-3">
+              <p className="font-display text-xl font-extrabold uppercase text-volt sm:text-2xl">
                 {s.value}
               </p>
-              <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-white/50">
+              <p className="font-mono text-[9px] font-bold uppercase tracking-widest text-white/50 sm:text-[10px]">
                 {s.label}
               </p>
             </div>
@@ -182,7 +182,7 @@ export default function Hero({ onSearch, loading = false }: HeroProps) {
       </motion.div>
 
       <p
-        className="text-outline-faint pointer-events-none absolute -bottom-2 left-1/2 z-0 -translate-x-1/2 whitespace-nowrap font-display text-5xl font-extrabold uppercase tracking-mega sm:text-7xl"
+        className="text-outline-faint pointer-events-none absolute -bottom-2 left-1/2 z-0 -translate-x-1/2 whitespace-nowrap font-display text-3xl font-extrabold uppercase tracking-mega sm:text-7xl"
         aria-hidden="true"
       >
         Find Your Next Domain

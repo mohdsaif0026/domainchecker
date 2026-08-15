@@ -19,8 +19,8 @@ interface SearchBarProps {
 const SIZE_STYLES: Record<SearchBarSize, { input: string; button: string; wrapper: string }> = {
   hero: {
     wrapper: "flex-col gap-3 sm:flex-row",
-    input: "h-auto px-5 py-5 pr-14 text-xl sm:text-2xl",
-    button: "w-full px-8 py-5 text-sm sm:w-auto sm:text-base",
+    input: "h-auto px-4 py-4 pr-12 text-lg sm:px-5 sm:py-5 sm:pr-14 sm:text-2xl",
+    button: "w-full px-6 py-4 text-sm sm:w-auto sm:px-8 sm:py-5 sm:text-base",
   },
   sticky: {
     wrapper: "flex-col gap-2 sm:flex-row",
@@ -106,7 +106,7 @@ export default function SearchBar({
       >
         <div className="relative flex-1">
           <Search
-            className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-white/40"
+            className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/40 sm:left-4 sm:h-5 sm:w-5"
             aria-hidden="true"
           />
           <form onSubmit={onFormSubmit} className="relative">
@@ -122,6 +122,8 @@ export default function SearchBar({
               aria-invalid={error ? true : undefined}
               aria-describedby={error ? "search-error" : undefined}
               autoComplete="off"
+              autoCorrect="off"
+              autoCapitalize="off"
               spellCheck={false}
               className={cn(
                 "w-full border-[3px] border-white/90 bg-ink-900 font-body text-white placeholder-white/30 outline-none transition-shadow",

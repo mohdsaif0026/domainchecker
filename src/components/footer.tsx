@@ -89,7 +89,7 @@ export function Footer() {
       />
 
       <div aria-hidden className="border-y-2 border-white/10 overflow-hidden whitespace-nowrap">
-        <p className="py-4 font-display text-4xl font-extrabold uppercase leading-none text-outline-faint tracking-tight select-none sm:py-6 sm:text-7xl lg:text-9xl">
+        <p className="py-3 font-display text-2xl font-extrabold uppercase leading-none text-outline-faint tracking-tight select-none sm:py-6 sm:text-7xl lg:text-9xl">
           FIND YOUR NEXT DOMAIN.
         </p>
       </div>

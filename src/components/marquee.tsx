@@ -25,16 +25,16 @@ const ROW_TWO = [
 function RowOneItem({ word }: { word: string }) {
   const filled = word === word.toUpperCase() && word !== ".AI";
   return (
-    <span className="flex items-center gap-8 pr-8">
+    <span className="flex items-center gap-4 pr-4 sm:gap-8 sm:pr-8">
       <span
         className={cn(
-          "whitespace-nowrap font-display text-4xl font-extrabold uppercase tracking-tight sm:text-5xl",
-          filled ? "bg-volt px-3 py-1 text-ink-950" : "text-outline"
+          "whitespace-nowrap font-display text-2xl font-extrabold uppercase tracking-tight sm:text-5xl",
+          filled ? "bg-volt px-2 py-0.5 text-ink-950 sm:px-3 sm:py-1" : "text-outline"
         )}
       >
         {word}
       </span>
-      <span className="text-2xl text-volt" aria-hidden="true">
+      <span className="text-xl text-volt sm:text-2xl" aria-hidden="true">
         ✦
       </span>
     </span>
@@ -43,11 +43,11 @@ function RowOneItem({ word }: { word: string }) {
 
 function RowTwoItem({ word }: { word: string }) {
   return (
-    <span className="flex items-center gap-10 pr-10">
-      <span className="text-outline-faint whitespace-nowrap font-display text-4xl font-extrabold uppercase tracking-tight sm:text-5xl">
+    <span className="flex items-center gap-5 pr-5 sm:gap-10 sm:pr-10">
+      <span className="text-outline-faint whitespace-nowrap font-display text-2xl font-extrabold uppercase tracking-tight sm:text-5xl">
         {word}
       </span>
-      <span className="text-xl text-neon-cyan/40" aria-hidden="true">
+      <span className="text-base text-neon-cyan/40 sm:text-xl" aria-hidden="true">
         ◆
       </span>
     </span>
@@ -58,7 +58,7 @@ export default function Marquee() {
   return (
     <div
       aria-hidden="true"
-      className="relative z-10 overflow-hidden border-y-2 border-white/10 bg-ink-900 py-6"
+      className="relative z-10 overflow-hidden border-y-2 border-white/10 bg-ink-900 py-4 sm:py-6"
     >
       <div className="marquee-track mb-4">
         <RowOne strip={ROW_ONE} />
