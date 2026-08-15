@@ -77,17 +77,11 @@ export default function DomainCard({
       <StatusBadge status={domain.status} />
 
       <div className={cn(registered && "opacity-60 saturate-50")}>
-        <header className="flex items-start justify-between gap-3 pr-16 sm:gap-4 sm:pr-20">
-          <h3 className="break-all font-display text-xl font-extrabold uppercase leading-none tracking-tight text-white sm:text-4xl">
+        <header className="flex items-start justify-between gap-3 pr-24 sm:gap-4 sm:pr-24">
+          <h3 className="min-w-0 break-all font-display text-lg font-extrabold uppercase leading-none tracking-tight text-white sm:text-4xl">
             {domain.label}
             <span className="text-volt">.{domain.extension}</span>
           </h3>
-          <ScoreRing
-            value={domain.score}
-            size={64}
-            color={scoreColor(domain.score)}
-            className="flex-shrink-0 sm:hidden"
-          />
           <ScoreRing
             value={domain.score}
             size={88}
@@ -95,6 +89,19 @@ export default function DomainCard({
             className="hidden flex-shrink-0 sm:block"
           />
         </header>
+
+        {/* Mobile score ring — placed below header to avoid overlap with StatusBadge */}
+        <div className="mt-3 flex items-center gap-3 sm:hidden">
+          <ScoreRing
+            value={domain.score}
+            size={56}
+            color={scoreColor(domain.score)}
+            className="flex-shrink-0"
+          />
+          <span className="font-mono text-[10px] font-bold uppercase tracking-widest text-white/40">
+            Brand Score
+          </span>
+        </div>
 
         <div className="mt-4 flex flex-wrap gap-1.5 sm:mt-5">
           {domain.tags.map((t) => (
