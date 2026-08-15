@@ -4,7 +4,7 @@
   <text x="400" y="60" font-family="Arial" font-size="14" font-weight="900" fill="#e8ff3a" text-anchor="middle">We found 50 more.</text>
   <rect x="20" y="80" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
   <text x="140" y="115" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">sparkify</text>
-  <text x="140" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">available right now, short & punchy</text>
+  <text x="140" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">available right now, short &amp; punchy</text>
   <rect x="35" y="155" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
   <text x="50" y="173" font-family="monospace" font-size="10" fill="#fff">sparkify.com</text>
   <rect x="200" y="161" width="35" height="16" fill="#e8ff3a" rx="2"/>
@@ -26,7 +26,7 @@
   <text x="477" y="208" font-family="Arial" font-size="7" font-weight="bold" fill="#050505" text-anchor="middle">available</text>
   <rect x="540" y="80" width="240" height="180" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="2"/>
   <text x="660" y="115" font-family="Arial" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">namelab</text>
-  <text x="660" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">short & punchy, startup energy</text>
+  <text x="660" y="140" font-family="monospace" font-size="9" fill="#888" text-anchor="middle">short &amp; punchy, startup energy</text>
   <rect x="555" y="155" width="210" height="28" fill="#0a0a0b" stroke="#1a1a1e" stroke-width="1"/>
   <text x="570" y="173" font-family="monospace" font-size="10" fill="#fff">namelab.com</text>
   <rect x="720" y="161" width="35" height="16" fill="#ffc94d" rx="2"/>
